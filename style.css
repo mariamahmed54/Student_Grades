@@ -1,0 +1,41 @@
+body {
+  background-color: #f1f4f9;
+}
+
+h1 {
+  color: #2c3e50;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+}
+
+#studentsContainer .student-item {
+  background-color: #e9f2ff;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+}
+
+#reportContainer .report-box {
+  background-color: #fff8e1;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+#errorBox {
+  min-height: 24px;
+  font-weight: bold;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
